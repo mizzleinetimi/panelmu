@@ -1,0 +1,5 @@
+{
+  "name": "Panelmu Comic Storyboarder",
+  "description": "An AI-powered storyboard generator that transforms your story ideas and character sketches into a complete comic book layout. Provide character references, a story, and optional style guides, and let Panelmu generate a detailed shot-by-shot plan with image prompts, dialogue, and a consistent art direction, ready for image generation.",
+  "requestFramePermissions": []
+}
